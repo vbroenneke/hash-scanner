@@ -1,4 +1,4 @@
-# hash-scanner# SHA-256 Hash Scanner
+# SHA-256 Hash Scanner
 
 A beginner-friendly Python CLI tool that calculates a local file's SHA-256 hash and checks it against a dictionary of known test hashes.
 
@@ -13,6 +13,6 @@ py hash_scanner.py
 ```
 Enter a filename (for example, test.txt) to print its SHA-256 hash and check for a match.
 
-Notes
+## Notes
 
 Uses a harmless test hash (hello) instead of live malware signatures.
